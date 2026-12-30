@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 30, 2026 at 04:18 AM
+-- Generation Time: Dec 30, 2026 at 03:45 PM
 -- Server version: 8.0.30
 -- PHP Version: 8.3.30
 
@@ -34,6 +34,13 @@ CREATE TABLE `kategori` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+--
+-- Dumping data for table `kategori`
+--
+
+INSERT INTO `kategori` (`kategori_id`, `kategori_name`, `kategori_keterangan`, `created_at`) VALUES
+(2, 'bahan baku', 'aadadasd', '2026-12-30 15:38:07');
+
 -- --------------------------------------------------------
 
 --
@@ -53,6 +60,13 @@ CREATE TABLE `produk` (
   `produk_status` tinyint(1) NOT NULL DEFAULT '1',
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `produk`
+--
+
+INSERT INTO `produk` (`produk_id`, `kategori_id`, `produk_kode`, `produk_name`, `produk_harga`, `produk_stok`, `produk_kondisi`, `produk_deskripsi`, `produk_gambar`, `produk_status`, `created_at`) VALUES
+(2, 2, '12331', 'gula', 9000, 7, 'baru', 'poopop', '83d7e03cc649a0250c27c3ba62601045.jpg', 1, '2026-12-30 15:41:25');
 
 -- --------------------------------------------------------
 
@@ -109,13 +123,13 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `kategori`
 --
 ALTER TABLE `kategori`
-  MODIFY `kategori_id` int NOT NULL AUTO_INCREMENT;
+  MODIFY `kategori_id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT for table `produk`
 --
 ALTER TABLE `produk`
-  MODIFY `produk_id` int NOT NULL AUTO_INCREMENT;
+  MODIFY `produk_id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT for table `users`
