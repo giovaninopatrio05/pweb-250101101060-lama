@@ -31,6 +31,16 @@
                             <i class="nav-icon bi bi-speedometer2"></i><p>Dashboard</p>
                         </a>
                     </li>
+                    <li class="nav-item">
+                <a href="<?= site_url('kategori') ?>" class="nav-link">
+        <i class="nav-icon bi bi-tags"></i><p>Kategori</p>
+    </a>
+</li>
+<li class="nav-item">
+    <a href="<?= site_url('produk') ?>" class="nav-link">
+        <i class="nav-icon bi bi-box-seam"></i><p>Produk</p>
+    </a>
+</li>
                 </ul>
             </nav>
         </div>
